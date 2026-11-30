@@ -2,5 +2,5 @@
 //правка1
 void main()
 {
-	printf("Hello world!\n");
+	printf("Hello world!\n");//привет мир
 }
